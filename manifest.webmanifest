@@ -1,0 +1,20 @@
+{
+  "name": "玩偶收藏 · 清单",
+  "short_name": "玩偶收藏",
+  "description": "迪士尼、Jellycat、三丽鸥、泡泡玛特玩偶收藏管理",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5e9d3",
+  "theme_color": "#c77a42",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "icons/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

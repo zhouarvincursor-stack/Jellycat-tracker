@@ -1,0 +1,9 @@
+{
+  "name": "plushie-collection",
+  "private": true,
+  "description": "玩偶收藏静态页，本地启动后可访问 http://127.0.0.1:5173",
+  "scripts": {
+    "start": "npx --yes serve@14 . -l 5173",
+    "serve": "npx --yes serve@14 . -l 5173"
+  }
+}
